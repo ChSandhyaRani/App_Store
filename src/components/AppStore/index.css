@@ -1,0 +1,35 @@
+/* Write your CSS here */
+.app-container {
+  background-image: linear-gradient(to bottom, #ffffff, #fff1eb, #ace0f9);
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Bree Serif;
+}
+.title {
+  color: #1e293b;
+}
+.search-input {
+  width: 170px;
+  border: none;
+}
+.search {
+  border: 1px solid #7b8794;
+  padding: 3px;
+  width: 190px;
+  display: flex;
+}
+.icon {
+  height: 20px;
+  width: 20px;
+}
+.tabs-container {
+  display: flex;
+}
+.App-list-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}

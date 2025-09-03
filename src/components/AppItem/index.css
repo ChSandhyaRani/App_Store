@@ -1,0 +1,11 @@
+/* Write your CSS here */
+.app-item {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  margin: 20px;
+}
+.app-icon {
+  width: 100px;
+  height: 100px;
+}

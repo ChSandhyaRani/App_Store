@@ -1,0 +1,18 @@
+/* Write your CSS here */
+li {
+  list-style-type: none;
+}
+button {
+  border: none;
+  cursor: pointer;
+  outline: none;
+  background-color: #ffffff;
+  margin-right: 12px;
+}
+.tab-button-active {
+  color: #2563eb;
+  border-bottom: 2px solid #2563eb;
+}
+.tab-button {
+  color: #7b8794;
+}
